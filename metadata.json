@@ -1,0 +1,8 @@
+{
+  "name": "FURNITURE",
+  "description": "Architectural solid wood furniture, tailored velvet seating, and alabaster lighting crafted for modern living.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
